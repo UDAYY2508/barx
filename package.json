@@ -1,0 +1,17 @@
+{
+  "name": "realtime-inventory-scanner",
+  "private": true,
+  "description": "Realtime Inventory Scanner System — Next.js + Express + Socket.IO",
+  "scripts": {
+    "dev": "concurrently -n server,web -c blue,magenta \"npm run dev -w server\" \"npm run dev -w web\"",
+    "build": "npm run build -w server && npm run build -w web",
+    "start": "concurrently \"npm run start -w server\" \"npm run start -w web\""
+  },
+  "workspaces": [
+    "server",
+    "web"
+  ],
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

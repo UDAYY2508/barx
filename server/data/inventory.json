@@ -1,0 +1,92 @@
+[
+  {
+    "barcode": "8901234567890",
+    "name": "Aurora Wireless Headphones",
+    "sku": "SKU-AUR-WH-01",
+    "stock": 42,
+    "price": 349.99,
+    "category": "Electronics",
+    "image": "https://picsum.photos/seed/aurora-wh/480/480"
+  },
+  {
+    "barcode": "012345678905",
+    "name": "Vertex Mechanical Keyboard",
+    "sku": "SKU-VRT-KB-88",
+    "stock": 18,
+    "price": 189.5,
+    "category": "Accessories",
+    "image": "https://picsum.photos/seed/vertex-kb/480/480"
+  },
+  {
+    "barcode": "5901234123457",
+    "name": "Nimbus USB-C Hub Pro",
+    "sku": "SKU-NMB-HUB-7",
+    "stock": 0,
+    "price": 79.99,
+    "category": "Accessories",
+    "image": "https://picsum.photos/seed/nimbus-hub/480/480"
+  },
+  {
+    "barcode": "4012345678901",
+    "name": "Helio 4K Webcam",
+    "sku": "SKU-HLC-CAM-4K",
+    "stock": 64,
+    "price": 129,
+    "category": "Electronics",
+    "image": "https://picsum.photos/seed/helio-cam/480/480"
+  },
+  {
+    "barcode": "5012345678900",
+    "name": "Pulse Fitness Tracker",
+    "sku": "SKU-PLS-FT-02",
+    "stock": 120,
+    "price": 99,
+    "category": "Wearables",
+    "image": "https://picsum.photos/seed/pulse-fit/480/480"
+  },
+  {
+    "barcode": "6001234567890",
+    "name": "Lumen Desk Lamp",
+    "sku": "SKU-LMN-DL-01",
+    "stock": 33,
+    "price": 59.95,
+    "category": "Home Office",
+    "image": "https://picsum.photos/seed/lumen-lamp/480/480"
+  },
+  {
+    "barcode": "7001234567890",
+    "name": "Echo Smart Speaker Mini",
+    "sku": "SKU-ECH-SP-MN",
+    "stock": 8,
+    "price": 49.99,
+    "category": "Smart Home",
+    "image": "https://picsum.photos/seed/echo-mini/480/480"
+  },
+  {
+    "barcode": "8001234567890",
+    "name": "Atlas Travel Backpack",
+    "sku": "SKU-ATL-BP-32",
+    "stock": 25,
+    "price": 145,
+    "category": "Lifestyle",
+    "image": "https://picsum.photos/seed/atlas-bp/480/480"
+  },
+  {
+    "barcode": "9001234567890",
+    "name": "Nova Ergonomic Chair",
+    "sku": "SKU-NVA-CH-ERG",
+    "stock": 5,
+    "price": 549,
+    "category": "Furniture",
+    "image": "https://picsum.photos/seed/nova-chair/480/480"
+  },
+  {
+    "barcode": "1111111111111",
+    "name": "Demo Universal Product",
+    "sku": "SKU-DEMO-001",
+    "stock": 999,
+    "price": 19.99,
+    "category": "Demo",
+    "image": "https://picsum.photos/seed/demo-uni/480/480"
+  }
+]
